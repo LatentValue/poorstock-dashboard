@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-28T21:55:19+00:00",
+  "started_at": "2026-11-29T21:56:54+00:00",
   "mode": "broad",
   "planned": 1887,
   "checked": 1887,
@@ -8,15 +8,15 @@
   "requests": 1937,
   "coverage_note": "PoorStock-discoverable companies only; not a completeness guarantee for MOPS.",
   "calendar_companies": 52,
-  "finished_at": "2026-11-28T23:32:08+00:00",
+  "finished_at": "2026-11-29T23:33:43+00:00",
   "status": "completed",
   "email_status": "disabled",
   "schema_version": 1,
   "tracking_started_at": "2026-09-14T20:14:28+00:00",
-  "new_links_this_run": 2,
-  "initial_inventory_this_run": 3,
+  "new_links_this_run": 0,
+  "initial_inventory_this_run": 0,
   "known_companies": 1887,
   "total_known_links": 8725,
-  "last_completed_at": "2026-11-28T23:32:08+00:00",
+  "last_completed_at": "2026-11-29T23:33:43+00:00",
   "schedule_label": "Daily at 11:00 a.m. EDT (15:00 UTC; start time, subject to GitHub delay)"
 }

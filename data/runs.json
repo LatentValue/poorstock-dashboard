@@ -1164,5 +1164,18 @@
     "initial_inventory_this_run": 3,
     "errors": [],
     "missing_pages": []
+  },
+  {
+    "started_at": "2026-11-29T21:56:54+00:00",
+    "finished_at": "2026-11-29T23:33:43+00:00",
+    "status": "completed",
+    "mode": "broad",
+    "planned": 1887,
+    "checked": 1887,
+    "requests": 1937,
+    "new_links_this_run": 0,
+    "initial_inventory_this_run": 0,
+    "errors": [],
+    "missing_pages": []
   }
 ]
