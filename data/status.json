@@ -1,24 +1,26 @@
 {
-  "started_at": "2026-12-02T12:43:52+00:00",
+  "started_at": "2026-12-03T16:56:15+00:00",
   "mode": "broad",
   "planned": 1890,
-  "checked": 1889,
+  "checked": 1888,
   "missing_pages": [
     "1589"
   ],
-  "errors": [],
+  "errors": [
+    "Network error fetching https://poorstock.com/earningcall/1409: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)"
+  ],
   "requests": 1940,
   "coverage_note": "PoorStock-discoverable companies only; not a completeness guarantee for MOPS.",
-  "calendar_companies": 51,
-  "finished_at": "2026-12-02T14:20:50+00:00",
-  "status": "completed_with_missing_pages",
+  "calendar_companies": 52,
+  "finished_at": "2026-12-03T18:33:40+00:00",
+  "status": "partial_or_failed",
   "email_status": "disabled",
   "schema_version": 1,
   "tracking_started_at": "2026-09-14T20:14:28+00:00",
-  "new_links_this_run": 61,
-  "initial_inventory_this_run": 2,
+  "new_links_this_run": 40,
+  "initial_inventory_this_run": 0,
   "known_companies": 1890,
-  "total_known_links": 8832,
+  "total_known_links": 8872,
   "last_completed_at": "2026-12-02T14:20:50+00:00",
   "schedule_label": "Daily at 11:00 a.m. EDT (15:00 UTC; start time, subject to GitHub delay)"
 }

@@ -1207,5 +1207,22 @@
     "missing_pages": [
       "1589"
     ]
+  },
+  {
+    "started_at": "2026-12-03T16:56:15+00:00",
+    "finished_at": "2026-12-03T18:33:40+00:00",
+    "status": "partial_or_failed",
+    "mode": "broad",
+    "planned": 1890,
+    "checked": 1888,
+    "requests": 1940,
+    "new_links_this_run": 40,
+    "initial_inventory_this_run": 0,
+    "errors": [
+      "Network error fetching https://poorstock.com/earningcall/1409: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)"
+    ],
+    "missing_pages": [
+      "1589"
+    ]
   }
 ]
