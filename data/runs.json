@@ -1284,5 +1284,20 @@
     "missing_pages": [
       "1589"
     ]
+  },
+  {
+    "started_at": "2026-12-09T01:01:29+00:00",
+    "finished_at": "2026-12-09T02:38:35+00:00",
+    "status": "completed_with_missing_pages",
+    "mode": "broad",
+    "planned": 1893,
+    "checked": 1892,
+    "requests": 1943,
+    "new_links_this_run": 29,
+    "initial_inventory_this_run": 0,
+    "errors": [],
+    "missing_pages": [
+      "1589"
+    ]
   }
 ]
