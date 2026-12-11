@@ -1314,5 +1314,22 @@
     "missing_pages": [
       "1589"
     ]
+  },
+  {
+    "started_at": "2026-12-11T07:21:10+00:00",
+    "finished_at": "2026-12-11T08:58:19+00:00",
+    "status": "partial_or_failed",
+    "mode": "broad",
+    "planned": 1894,
+    "checked": 1892,
+    "requests": 1944,
+    "new_links_this_run": 52,
+    "initial_inventory_this_run": 0,
+    "errors": [
+      "Network error fetching https://poorstock.com/earningcall/3229: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    ],
+    "missing_pages": [
+      "1589"
+    ]
   }
 ]
