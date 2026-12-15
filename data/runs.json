@@ -1,20 +1,5 @@
 [
   {
-    "started_at": "2026-09-14T20:14:28+00:00",
-    "finished_at": "2026-09-14T20:14:31+00:00",
-    "status": "failed",
-    "mode": "broad",
-    "planned": 0,
-    "checked": 0,
-    "requests": 2,
-    "new_links_this_run": 0,
-    "initial_inventory_this_run": 0,
-    "errors": [
-      "HTTP 403; stopping, not bypassing. Retry-After: not supplied"
-    ],
-    "missing_pages": []
-  },
-  {
     "started_at": "2026-09-15T18:32:08+00:00",
     "finished_at": "2026-09-15T18:32:11+00:00",
     "status": "failed",
@@ -1373,6 +1358,24 @@
     "new_links_this_run": 4,
     "initial_inventory_this_run": 0,
     "errors": [],
+    "missing_pages": [
+      "1589"
+    ]
+  },
+  {
+    "started_at": "2026-12-15T11:44:13+00:00",
+    "finished_at": "2026-12-15T13:26:49+00:00",
+    "status": "partial_or_failed",
+    "mode": "broad",
+    "planned": 1895,
+    "checked": 1892,
+    "requests": 1945,
+    "new_links_this_run": 57,
+    "initial_inventory_this_run": 0,
+    "errors": [
+      "Network error fetching https://poorstock.com/earningcall/1584: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
+      "Network error fetching https://poorstock.com/earningcall/2941: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)"
+    ],
     "missing_pages": [
       "1589"
     ]
