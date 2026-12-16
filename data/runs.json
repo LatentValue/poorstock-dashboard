@@ -1,20 +1,5 @@
 [
   {
-    "started_at": "2026-09-15T18:32:08+00:00",
-    "finished_at": "2026-09-15T18:32:11+00:00",
-    "status": "failed",
-    "mode": "broad",
-    "planned": 0,
-    "checked": 0,
-    "requests": 2,
-    "new_links_this_run": 0,
-    "initial_inventory_this_run": 0,
-    "errors": [
-      "HTTP 403; stopping, not bypassing. Retry-After: not supplied"
-    ],
-    "missing_pages": []
-  },
-  {
     "started_at": "2026-09-16T18:30:02+00:00",
     "finished_at": "2026-09-16T18:30:05+00:00",
     "status": "failed",
@@ -1375,6 +1360,33 @@
     "errors": [
       "Network error fetching https://poorstock.com/earningcall/1584: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
       "Network error fetching https://poorstock.com/earningcall/2941: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)"
+    ],
+    "missing_pages": [
+      "1589"
+    ]
+  },
+  {
+    "started_at": "2026-12-16T07:12:27+00:00",
+    "finished_at": "2026-12-16T07:38:28+00:00",
+    "status": "partial_or_failed",
+    "mode": "broad",
+    "planned": 1895,
+    "checked": 394,
+    "requests": 455,
+    "new_links_this_run": 2,
+    "initial_inventory_this_run": 0,
+    "errors": [
+      "Network error fetching https://poorstock.com/earningcall/2002: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
+      "Network error fetching https://poorstock.com/earningcall/2008: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
+      "Network error fetching https://poorstock.com/earningcall/2012: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
+      "Network error fetching https://poorstock.com/earningcall/2020: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
+      "Network error fetching https://poorstock.com/earningcall/2027: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
+      "Network error fetching https://poorstock.com/earningcall/2305: HTTPSConnectionPool(host='poorstock.com', port=443): Read timed out. (read timeout=30)",
+      "HTTP 522 fetching https://poorstock.com/earningcall/2308",
+      "HTTP 522 fetching https://poorstock.com/earningcall/2312",
+      "HTTP 522 fetching https://poorstock.com/earningcall/2313",
+      "HTTP 522 fetching https://poorstock.com/earningcall/2314",
+      "Five consecutive company errors; stopping this scan."
     ],
     "missing_pages": [
       "1589"
