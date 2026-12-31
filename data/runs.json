@@ -1,20 +1,5 @@
 [
   {
-    "started_at": "2026-10-01T19:55:08+00:00",
-    "finished_at": "2026-10-01T19:55:11+00:00",
-    "status": "failed",
-    "mode": "broad",
-    "planned": 0,
-    "checked": 0,
-    "requests": 2,
-    "new_links_this_run": 0,
-    "initial_inventory_this_run": 0,
-    "errors": [
-      "HTTP 403; stopping, not bypassing. Retry-After: not supplied"
-    ],
-    "missing_pages": []
-  },
-  {
     "started_at": "2026-10-02T19:35:03+00:00",
     "finished_at": "2026-10-02T19:35:06+00:00",
     "status": "failed",
@@ -1386,6 +1371,21 @@
     "checked": 1905,
     "requests": 1956,
     "new_links_this_run": 28,
+    "initial_inventory_this_run": 0,
+    "errors": [],
+    "missing_pages": [
+      "1589"
+    ]
+  },
+  {
+    "started_at": "2026-12-31T21:05:54+00:00",
+    "finished_at": "2026-12-31T22:43:40+00:00",
+    "status": "completed_with_missing_pages",
+    "mode": "broad",
+    "planned": 1906,
+    "checked": 1905,
+    "requests": 1956,
+    "new_links_this_run": 11,
     "initial_inventory_this_run": 0,
     "errors": [],
     "missing_pages": [
